@@ -1,0 +1,20 @@
+# .gitignore for .NET projects
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.userprefs
+*.DotSettings
+.vs/
+.vscode/
+*.db
+*.sqlite
+*.DS_Store
+*.log
+*.cache
+*.ide
+*.resharper
+*.vspscc
+.nuget/packages/
+TestResults/
